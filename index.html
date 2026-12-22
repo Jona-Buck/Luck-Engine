@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10171e"><meta name="description" content="Build a kinetic machine. Route energy and combine modules.">
+<title>Luck Engine — Kinetic System Lab</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body><main class="shell">
+<header><a class="brand" href="#"><span class="mark">ϟ</span><span><b>LUCK ENGINE</b><small>KINETIC SYSTEM LAB</small></span></a><span class="tag">PROTOTYPE 0.1.0</span></header>
+<section class="intro"><div><p class="eyebrow">EXPERIMENT 001 / FIRST CIRCUIT</p><h1>Make the machine <em>work.</em></h1><p class="sub">Route energy through a modular system. Build a path, run the machine and improve its output.</p></div><div class="resources"><div><small>ALLOY</small><b id="alloy">14</b></div><div><small>FLUX</small><b id="flux">0</b></div><div><small>SYSTEM</small><b id="status">PAUSED</b></div></div></section>
+<section class="layout"><section class="panel machine"><div class="panelhead"><div><small>YOUR WORKSPACE</small><h2>Machine grid</h2></div><div class="controls"><button id="rotate">↻ Rotate</button><button id="reset">Reset</button><button class="primary" id="run">▶ Run machine</button></div></div><div class="legend"><span>◆ CORE</span><span>◇ COLLECTOR</span><span>Select a module, then click an empty cell</span></div><div class="boardwrap"><div id="board" class="board" role="grid" aria-label="Machine grid"></div></div><div class="boardfoot"><span>GRID 09 × 07</span><span id="message">Choose a module to begin.</span></div><div class="mission"><small>CURRENT OBJECTIVE</small><b id="mission">Connect the Core to the Collector</b><div class="progress"><i id="progress"></i></div><p id="missioncopy">Build a continuous route from the Core on the left to the Collector on the right.</p></div></section>
+<aside><section class="panel"><small>CONSTRUCTION</small><h2>Machine parts</h2><div class="parts">
+<button class="part selected" data-part="belt"><b>→</b><span><strong>Conveyor</strong><small>Moves a pulse forward</small></span><i>1 alloy</i></button>
+<button class="part" data-part="elbow"><b>↱</b><span><strong>Elbow</strong><small>Turns the pulse 90°</small></span><i>2 alloy</i></button>
+<button class="part" data-part="splitter"><b>⑂</b><span><strong>Splitter</strong><small>Creates a second route</small></span><i>3 alloy</i></button>
+<button class="part" data-part="amplifier"><b>×2</b><span><strong>Amplifier</strong><small>Doubles pulse strength</small></span><i>4 alloy</i></button></div><p id="selected">Conveyor selected. Click an empty grid cell to place it.</p><button id="erase" class="erase">⌫ Eraser tool</button></section>
+<section class="panel"><small>LIVE OUTPUT</small><h2>Telemetry</h2><div class="stats"><div><small>COLLECTED</small><b id="collected">0</b></div><div><small>LOST PULSES</small><b id="lost">0</b></div><div><small>ACTIVE PULSES</small><b id="active">0</b></div><div><small>BEST OUTPUT</small><b id="best">0</b></div></div><small>EVENT LOG</small><p id="log" class="log">System initialized. Awaiting input.</p></section></aside></section>
+<footer>LUCK ENGINE — A KINETIC SYSTEM EXPERIMENT <span><kbd>R</kbd> ROTATE · <kbd>SPACE</kbd> RUN/PAUSE</span></footer>
+</main><script type="module" src="./src/main.js"></script></body></html>
